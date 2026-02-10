@@ -1,0 +1,18 @@
+{
+  "user_profile": {
+    "age": 26,
+    "occupation": "farmer",
+    "state": "Karnataka",
+    "annual_income": 180000
+  },
+  "eligible_schemes": [
+    {
+      "name": "PM Kisan Samman Nidhi",
+      "benefit": "₹6000 per year"
+    },
+    {
+      "name": "Kisan Credit Card",
+      "benefit": "Low interest agricultural loans"
+    }
+  ]
+}
